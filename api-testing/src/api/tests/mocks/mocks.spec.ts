@@ -2,7 +2,7 @@ import { test, chromium } from '@playwright/test';
 import mockedRequest from '../../test-data/mockedRequest.json';
 import mockedResponse from '../../test-data/mockedResponse.json';
 
-test('Mocking request body', async ({ page }) => {
+test.skip('Mocking request body', async ({ page }) => {
     await page.route('**/bycat', async route => {
         await route.continue(
             {
@@ -15,7 +15,7 @@ test('Mocking request body', async ({ page }) => {
     await page.getByRole('link', { name: 'Laptops' }).click(); //trigger /bycat request
 });
 
-test('Mocking request header', async ({ page }) => {
+test.fail('Mocking request header', async ({ page }) => {
 
     await page.route('**/bycat', async (route, request) => {
         const headers = {

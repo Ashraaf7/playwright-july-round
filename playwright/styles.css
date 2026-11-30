@@ -1,0 +1,14 @@
+#carouselExampleIndicators > ol {
+    visibility: hidden;
+}
+
+#carouselExampleIndicators > div {
+    visibility: hidden;
+}
+
+.carousel-control-prev {
+    visibility: hidden;
+}
+.carousel-control-next {
+    visibility: hidden;
+}

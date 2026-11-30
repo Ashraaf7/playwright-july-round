@@ -3,13 +3,17 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:mock": "npx playwright test mocks.spec.ts --project=ui-chrome",
+    "report:generate": "allure generate ./allure-results  --output ./allure-report --clean"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.6",
+    "allure-playwright": "^3.15.0"
   }
 }
