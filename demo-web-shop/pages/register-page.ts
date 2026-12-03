@@ -1,4 +1,5 @@
 import { type Page, type Locator, expect } from '@playwright/test';
+import { logger } from '../utils/logger';
 
 enum gender {
     Male,
@@ -37,22 +38,30 @@ export class RegisterPage {
 
     //Actions for the registration page elements
     async navigateTo() {
+        logger.info(`Navigating to register page: ${this.url}`);
         await this.page.goto(this.url);
     }
 
     async register(gender: gender, firstName: string, lastName: string, email: string, password: string, confirmPassword: string) {
         const genderRadio = this.page.getByRole('radio', { name: gender.toString() });
+        logger.info(`Registering user ${email}`);
+        logger.debug(`Filling first name with ${firstName}`);
         await this.firstNameInput.fill(firstName);
+        logger.debug(`Filling last name with ${lastName}`);
         await this.lastNameInput.fill(lastName);
+        logger.debug(`Filling email input with ${email}`);
         await this.emailInput.fill(email);
+        logger.debug('Filling password and confirm password inputs');
         await this.passwordInput.fill(password);
         await this.confirmPasswordInput.fill(confirmPassword);
+        logger.info('Clicking Register button');
         await this.registerButton.click();
     }
 
 
     //Assertions for the registration page elements
     async expectRegistrationMessage() {
+        logger.info('Validating registration completed message');
         await expect(this.registerationMessageLocator).toHaveText(this.registrationMessage);
     }
 

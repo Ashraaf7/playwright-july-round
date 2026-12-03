@@ -4,6 +4,7 @@ import { HomePage } from '../../pages/home-page';
 import loginData from '../../test-data/loginData.json';
 import products from '../../test-data/products.json';
 import { CartPage } from '../../pages/cart-page';
+import { logger } from '../../utils/logger';
 
 type fixures = {
     login: LoginPage;
@@ -14,7 +15,7 @@ type fixures = {
 
 export const test = base.extend<fixures>({
     login: async ({ page }, use) => {
-        //pre conditions
+        logger.info('Fixture login: starting login precondition');
         const loginPage = new LoginPage(page);
         await loginPage.navigateTo();
         await loginPage.login(loginData.email, loginData.password);
@@ -22,21 +23,21 @@ export const test = base.extend<fixures>({
 
         await use(loginPage);
 
-        //post conditions
+        logger.info('Fixture login: starting logout postcondition');
         const homePage = new HomePage(page);
         await homePage.logout();
         await homePage.expectUserLoggedOut();
     },
 
     home: async ({ login, page }, use) => {
-        //pre conditions
+        logger.info('Fixture home: adding product before the test');
         const homePage = new HomePage(page);
         await homePage.addToCart(products.productName);
 
 
         await use(homePage); //test case executuion
 
-        //post conditions (if needed)
+        logger.info('Fixture home: clearing cart after the test');
         const cartPage = new CartPage(page);
         await cartPage.navigateTo();
         await cartPage.clearCart();

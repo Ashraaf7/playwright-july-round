@@ -9,7 +9,15 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.63.0",
-    "@types/node": "^26.2.0"
+    "@types/node": "^26.2.0",
+    "accessibility-reporter": "file:C:/Users/LOQ/Desktop/accessibility-reporter",
+    "eslint": "^10.16.0",
+    "eslint-plugin-playwright": "^2.12.2",
+    "globals": "^17.15.0",
+    "jiti": "^2.7.0",
+    "typescript-eslint": "^8.74.0"
   }
 }

@@ -38,6 +38,8 @@ jobs:
       run: npm ci
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
+    - name: run linting
+      run: npx eslint . --ext .ts
     - name: Run Playwright tests 
       run: npx playwright test --project=edge
     - uses: actions/upload-artifact@v4

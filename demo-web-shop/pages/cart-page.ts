@@ -1,4 +1,5 @@
 import { type Page, type Locator, expect } from '@playwright/test';
+import { logger } from '../utils/logger';
 
 
 export class CartPage {
@@ -27,16 +28,19 @@ export class CartPage {
 
     //Methods for interacting with the cart page elements
     async navigateTo() {
+        logger.info(`Navigating to cart page: ${this.url}`);
         await this.page.goto(this.url);
     }
 
     async clearCart() {
+        logger.info('Selecting cart items and clicking Update shopping cart');
         await this.itemsCheckbox.check();
         await this.updateShoppingCartButton.click();
     }
 
     //Assert methods for verifying the cart page elements
     async validateCartToBeEmpty() {
+        logger.info('Validating shopping cart is empty');
         await expect(this.emptyCartMessageLocator).toHaveText(this.emptyCartMessage);
     }
 

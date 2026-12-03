@@ -43,7 +43,27 @@ export default defineConfig({
       name: 'chrome',
       use: { ...devices['Desktop Chrome'] },
     },
-    // {
+
+    {
+      name: 'en',
+      use: {
+        locale: 'en'
+      },
+      metadata: {
+        language: 'en'
+      }
+    },
+
+    {
+      name: 'ar',
+      use: {
+        locale: 'ar-EG'
+      },
+      metadata: {
+        language: 'ar'
+      }
+    }
+    // {`
     //   name: 'smokeTests',
     //   use: { ...devices['Desktop Chrome'] },
     //   // testMatch: /.*\.smoke\.spec\.ts/,
