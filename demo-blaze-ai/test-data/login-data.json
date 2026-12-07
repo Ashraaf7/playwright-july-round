@@ -1,0 +1,30 @@
+[
+  {
+    "scenario": "Successful login with valid credentials",
+    "username": "test",
+    "password": "test",
+    "shouldSucceed": true,
+    "expectedMessage": "Welcome test"
+  },
+  {
+    "scenario": "Login with invalid username",
+    "username": "invalidUser_xyz",
+    "password": "test",
+    "shouldSucceed": false,
+    "expectedMessage": "User does not exist."
+  },
+  {
+    "scenario": "Login with invalid password",
+    "username": "test",
+    "password": "wrongPassword123",
+    "shouldSucceed": false,
+    "expectedMessage": "Wrong password."
+  },
+  {
+    "scenario": "Login with empty credentials",
+    "username": "",
+    "password": "",
+    "shouldSucceed": false,
+    "expectedMessage": "Please fill out Username and Password."
+  }
+]

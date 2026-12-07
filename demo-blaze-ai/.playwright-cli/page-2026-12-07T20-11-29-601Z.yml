@@ -1,0 +1,696 @@
+- generic [active] [ref=f3e1]:
+  - generic:
+    - generic:
+      - link "التخطي إلى المحتوى الرئيسي" [ref=f3e2] [cursor=pointer]
+      - link "مساعدة بشأن إمكانية الوصول" [ref=f3e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=ar
+  - generic [ref=f3e8]:
+    - search [ref=f3e9]:
+      - generic [ref=f3e11]:
+        - link "إذهب إلى صفحة Google الرئيسية" [ref=f3e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=ar&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQPHoECAcQBA
+        - generic [ref=f3e21]:
+          - generic [ref=f3e23]:
+            - status [ref=f3e24]
+            - alert [ref=f3e25]
+          - generic [ref=f3e26]:
+            - combobox "بحث" [ref=f3e28]: Mohamed Salah Mohamed Salah
+            - generic [ref=f3e29]:
+              - button "محو" [ref=f3e33] [cursor=pointer]
+              - generic [ref=f3e38]:
+                - button "أدوات الإدخال" [ref=f3e41] [cursor=pointer]
+                - button "البحث الصوتي" [ref=f3e47] [cursor=pointer]
+                - button "بحث بالصور" [ref=f3e52] [cursor=pointer]
+    - generic [ref=f3e55]:
+      - button "الإعدادات" [ref=f3e57] [cursor=pointer]
+      - button "مشاركة" [ref=f3e62] [cursor=pointer]
+      - generic [ref=f3e69]:
+        - button "تطبيقات Google" [ref=f3e71] [cursor=pointer]
+        - link "تسجيل الدخول" [ref=f3e76] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=ar&passive=true&continue=https://www.google.com/search%3Fq%3DMohamed%2BSalah%26sca_esv%3D4aa8f5131cdfb6cc%26sxsrf%3DAKL5yDjerNB8Y37hNTMmz-LmfPGYJZA7bg%253A1796674282236%26source%3Dhp%26ei%3D6hIXa67vDL2H9u8Puq-woQg%26iflsig%3DAHSINFcAAAAAaxcg-qiCH4zb6Vm_TT_tRyKOXu7nztxf%26ved%3D2ahUKEwiujPmijcKYAxW9g_0HHboXLIQQ4dUDegQIARAa%26uact%3D5%26oq%3DMohamed%2BSalah%26gs_lp%3DEgdnd3Mtd2l6Ig1Nb2hhbWVkIFNhbGFoMgsQLhiABBixAxiDATILEAAYgAQYsQMYgwEyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjJA1AAWABwAHgAkAEAmAFVoAFVqgEBMbgBA8gBAPgBAZgCAaACYJgDAJIHATGgB68FsgcBMbgHYMIHAzMtMcgHCIAIAQ%26sclient%3Dgws-wiz%26sei%3D8BIXa83IDtrs7_UP_PWb-Q0&ec=futura_srp_og_si_72236_p
+  - generic [ref=f3e78]:
+    - navigation [ref=f3e84]:
+      - generic [ref=f3e90]:
+        - list [ref=f3e91]:
+          - listitem [ref=f3e92]:
+            - link "وضع AI" [ref=f3e95] [cursor=pointer]:
+              - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&udm=50&source=hp&fbs=ACAhTvylI0eYxvlNK740wFrrgCcOyB5we40BqkKaqMKHA9HbYrS9f5w4s_bMEU58qBKiOrnrk2g2S3Rf6rrbNdDUWOnLfl8dgilREL6iAGN1thPctM9uApP6TWIsJXZYJJQyVp1mPKQTJbbLLNTcdxFS9rtJkpc88G5KgqjjnPfxUTuee8FglHMoWQWdYwL7eKIy5ZgUKijRCfaFQlvCVXfGVmum-7IiQaUvil3TyXMUpeIgg4cm9QCyjxPNFlNTpxX2uTGLiVoM7Ara9aUQmYt7U9ZG-amiTg&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ2J8OegQIExAD
+          - listitem [ref=f3e99]:
+            - link "الكل" [disabled] [ref=f3e100]
+          - listitem [ref=f3e103]:
+            - link "صور" [ref=f3e104] [cursor=pointer]:
+              - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&udm=2&fbs=ACAhTvylI0eYxvlNK740wFrrgCcOyB5we40BqkKaqMKHA9HbYrS9f5w4s_bMEU58qBKiOrnrk2g2S3Rf6rrbNdDUWOnLfl8dgilREL6iAGN1thPctM9uApP6TWIsJXZYJJQyVp1mPKQTJbbLLNTcdxFS9rtJkpc88G5KgqjjnPfxUTuee8FglHMoWQWdYwL7eKIy5ZgUKijRCfaFQlvCVXfGVmum-7IiQaUvil3TyXMUpeIgg4cm9QCyjxPNFlNTpxX2uTGLiVoM7Ara9aUQmYt7U9ZG-amiTg&q=Mohamed+Salah&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQtKgLegQIGRAB
+          - listitem [ref=f3e107]:
+            - link "أخبار" [ref=f3e108] [cursor=pointer]:
+              - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=Mohamed+Salah&tbm=nws&source=lnms&fbs=ACAhTvylI0eYxvlNK740wFrrgCcOyB5we40BqkKaqMKHA9HbYrS9f5w4s_bMEU58qBKiOrnrk2g2S3Rf6rrbNdDUWOnLfl8dgilREL6iAGN1thPctM9uApP6TWIsJXZYJJQyVp1mPKQTJbbLLNTcdxFS9rtJkpc88G5KgqjjnPfxUTuee8FglHMoWQWdYwL7eKIy5ZgUKijRCfaFQlvCVXfGVmum-7IiQaUvil3TyXMUpeIgg4cm9QCyjxPNFlNTpxX2uTGLiVoM7Ara9aUQmYt7U9ZG-amiTg&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ0pQJegQIGBAB
+          - listitem [ref=f3e111]:
+            - link "فيديوهات" [ref=f3e112] [cursor=pointer]:
+              - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&udm=vids&fbs=ACAhTvylI0eYxvlNK740wFrrgCcOyB5we40BqkKaqMKHA9HbYrS9f5w4s_bMEU58qBKiOrnrk2g2S3Rf6rrbNdDUWOnLfl8dgilREL6iAGN1thPctM9uApP6TWIsJXZYJJQyVp1mPKQTJbbLLNTcdxFS9rtJkpc88G5KgqjjnPfxUTuee8FglHMoWQWdYwL7eKIy5ZgUKijRCfaFQlvCVXfGVmum-7IiQaUvil3TyXMUpeIgg4cm9QCyjxPNFlNTpxX2uTGLiVoM7Ara9aUQmYt7U9ZG-amiTg&q=Mohamed+Salah&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQtKgLegQIFxAB
+          - listitem [ref=f3e115]:
+            - link "فيديوهات قصيرة" [ref=f3e116] [cursor=pointer]:
+              - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&udm=short_vids&fbs=ACAhTvylI0eYxvlNK740wFrrgCcOyB5we40BqkKaqMKHA9HbYrS9f5w4s_bMEU58qBKiOrnrk2g2S3Rf6rrbNdDUWOnLfl8dgilREL6iAGN1thPctM9uApP6TWIsJXZYJJQyVp1mPKQTJbbLLNTcdxFS9rtJkpc88G5KgqjjnPfxUTuee8FglHMoWQWdYwL7eKIy5ZgUKijRCfaFQlvCVXfGVmum-7IiQaUvil3TyXMUpeIgg4cm9QCyjxPNFlNTpxX2uTGLiVoM7Ara9aUQmYt7U9ZG-amiTg&q=Mohamed+Salah&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQs6gLegQIFhAB
+          - listitem [ref=f3e119]:
+            - link "الويب" [ref=f3e120] [cursor=pointer]:
+              - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&udm=web&fbs=ACAhTvylI0eYxvlNK740wFrrgCcOyB5we40BqkKaqMKHA9HbYrS9f5w4s_bMEU58qBKiOrnrk2g2S3Rf6rrbNdDUWOnLfl8dgilREL6iAGN1thPctM9uApP6TWIsJXZYJJQyVp1mPKQTJbbLLNTcdxFS9rtJkpc88G5KgqjjnPfxUTuee8FglHMoWQWdYwL7eKIy5ZgUKijRCfaFQlvCVXfGVmum-7IiQaUvil3TyXMUpeIgg4cm9QCyjxPNFlNTpxX2uTGLiVoM7Ara9aUQmYt7U9ZG-amiTg&q=Mohamed+Salah&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQs6gLegQIFRAB
+          - listitem [ref=f3e123]:
+            - button [ref=f3e124] [cursor=pointer]:
+              - generic "فلاتر إضافية" [ref=f3e125]: المزيد
+        - button "الأدوات" [ref=f3e132] [cursor=pointer]
+    - heading "نتائج البحث" [level=1] [ref=f3e139]
+    - generic [ref=f3e145]:
+      - generic [ref=f3e146]: Looking for results in English?
+      - link [ref=f3e147] [cursor=pointer]:
+        - /url: "#"
+      - link "Change to English" [ref=f3e151] [cursor=pointer]:
+        - /url: /setprefs?sig=0_RRR_B-obCirhHr9yuwMPANdpxbE%3D&source=en_ignored_notification&prev=https://www.google.com/search?q%3DMohamed%2BSalah%26sca_esv%3D4aa8f5131cdfb6cc%26sxsrf%3DAKL5yDjerNB8Y37hNTMmz-LmfPGYJZA7bg:1796674282236%26source%3Dhp%26ei%3D6hIXa67vDL2H9u8Puq-woQg%26iflsig%3DAHSINFcAAAAAaxcg-qiCH4zb6Vm_TT_tRyKOXu7nztxf%26ved%3D2ahUKEwiujPmijcKYAxW9g_0HHboXLIQQ4dUDegQIARAa%26uact%3D5%26oq%3DMohamed%2BSalah%26gs_lp%3DEgdnd3Mtd2l6Ig1Nb2hhbWVkIFNhbGFoMgsQLhiABBixAxiDATILEAAYgAQYsQMYgwEyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjJA1AAWABwAHgAkAEAmAFVoAFVqgEBMbgBA8gBAPgBAZgCAaACYJgDAJIHATGgB68FsgcBMbgHYMIHAzMtMcgHCIAIAQ%26sclient%3Dgws-wiz%26sei%3D8BIXa83IDtrs7_UP_PWb-Q0&hl=en&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQhoQCKAF6BAgPEAQ
+      - link "الاستمرار باللغة العربية" [ref=f3e152] [cursor=pointer]:
+        - /url: "#"
+      - link "إعدادات اللغة" [ref=f3e154] [cursor=pointer]:
+        - /url: /preferences?lang=1&hl=ar&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQiIQCKAN6BAgPEAY#languages
+    - generic [ref=f3e155]:
+      - main [ref=f3e156]:
+        - generic [ref=f3e165]:
+          - heading "محمد صلاح" [level=2] [ref=f3e168]
+          - generic [ref=f3e169]:
+            - generic [ref=f3e170]: لاعب كرة قدم مصري
+            - button "خيارات إضافية لـ محمد صلاح" [ref=f3e178] [cursor=pointer]
+        - group "النتائج المميّزة" [ref=f3e190]:
+          - generic [ref=f3e192]:
+            - list [ref=f3e195]:
+              - listitem [ref=f3e196]:
+                - button [ref=f3e199] [cursor=pointer]:
+                  - generic [ref=f3e200]:
+                    - 'img "صورة World Cup 2026: Mohamed Salah a doubt for Egypt''s last-32 tie with hamstring injury - BBC Sport" [ref=f3e202]'
+                    - generic: "المصدر: BBC"
+              - listitem [ref=f3e203]:
+                - button [ref=f3e206] [cursor=pointer]:
+                  - img "صورة Egypt football star Mohamed Salah signs new deal with Liverpool" [ref=f3e209]
+              - listitem [ref=f3e210]:
+                - button [ref=f3e213] [cursor=pointer]:
+                  - img "صورة Mohamed Salah | 2026 FIFA World Cup, Biography, Liverpool ..." [ref=f3e216]
+              - listitem [ref=f3e217]:
+                - link "المزيد من الصور" [ref=f3e220] [cursor=pointer]:
+                  - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=Mohamed+Salah&udm=2&source=univ&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQnN8JegQILhAD
+            - link "الإحصاءات سوبر ليغ · طرابزون سبور · 2026-27 14 مباريات 10 أهداف 4 تمريرات حاسمة 2 البطاقات الصفراء" [ref=f3e228] [cursor=pointer]:
+              - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=&si=AE1YtOqjgYZf43r_6eqgs0Uy_besnmxBIeRUKPdZ7O4m6ulBL-_hDfcvdJYAVfzt7BARypRWAR2L0Pz0Qf3B5uT5DoPmqvn2nYO9Bb6Y9Sxs_CGbdAQWOhM%3D&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQi4sKegQIKhAB&ictx=0
+              - generic [ref=f3e229]:
+                - generic [ref=f3e230]:
+                  - generic [ref=f3e231]: الإحصاءات
+                  - generic "سوبر ليغ · طرابزون سبور · 2026-27" [ref=f3e232]
+                - generic [ref=f3e235]:
+                  - generic [ref=f3e236]:
+                    - generic [ref=f3e237]: "14"
+                    - generic [ref=f3e238]: مباريات
+                  - generic [ref=f3e240]:
+                    - generic [ref=f3e241]: "10"
+                    - generic [ref=f3e242]: أهداف
+                  - generic [ref=f3e244]:
+                    - generic [ref=f3e245]: "4"
+                    - generic [ref=f3e246]: تمريرات حاسمة
+                  - generic [ref=f3e248]:
+                    - generic [ref=f3e249]: "2"
+                    - generic [ref=f3e250]: البطاقات الصفراء
+            - 'link "Goal.com في ليلة سقوط مركز العالم: محمد صلاح يفرض قانونه في بابارا بارك.. حطم رقم الـ 22 عامًا وأنذر فنربخشه لم يحتج النجم المصري محمد صلاح لأكثر من 10 دقائق ليبطل مفعول ضيفه الاستثنائي نادي مصنع الذخيرة، في ليلة استعاد فيها بريقه الكلاسيكي وساهم في... . قبل يوم واحد" [ref=f3e255] [cursor=pointer]':
+              - /url: /goto?url=CAES6gQBxCJF16lPgKUxheP75nbjOEDA-HUmm5bG3qYVhKrLDP6-Loh58Edf6Kx13134bUjd-uDKkm7cQVXYirlw1nSq9LDE2QhcxTMGrG9_MspyRHhMjGzGFwwDyTwfKY74h-PUypSFIGl68-H1nHmBYjhaEQQuzZu-NALq3_ZcbfYoB66V82CSiKLApsZxMaXXNJO_tlVX2WnBbMP77SRu8TKr6jIwEU3BG442o2Y5co7Jp0QabjTt5_pde1ookVacAa7vHrhY7INNF6OkiDfDYwzRjrf1er5lzReUWVm7higNyJNtpWGpLIWkQqD7lmN-2YRrDsRi8Ho7IDLOVyY1sIOOd4KX05fgon7rg2doCsPYL-VHoqTqA-7-SR9vLE7PGpg_DSbKF5EIbtzBW6PwzcyR8ESEbrSsiXUMUDPNEmSOSXxlYYEQwbF5MCY2L1RVQdcPHE1vTs8zlF0zyI9ZT3YlRFTI573qRbyM4z9PMX5OhMw3vPA8scY89PlAiiXkttMjM5hiMO-TdhZZs59XXbsHLkJ771CUPeei6iro1awGk25O_NYPhxi-jA6adQOS1jiirLDcIl7Y5vFUKeXAjcTQ4IkPEJLoumnIEiL-5E-eepuaj8L2YMAmCTIWCYu4cidJ01aQxJ4_dGjtzloqtPQNmdMYuFW8tTWoMtnDPpNPgLlSDOm5m7QGxpR-vyXWeEF4Xn0A2tWoBDrv3TRTJ2SXHo9l7rejF1cLUcU-qyNIECJxwC_g9idKLm6CKNo20vATOgpjdzaoTmX0SRK8NPZrSYK4GxHx-UpFE2rC6enYENf85r3WT_C83gg&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+              - generic [ref=f3e259]:
+                - generic [ref=f3e260]:
+                  - generic [ref=f3e261]: Goal.com
+                  - 'heading "في ليلة سقوط مركز العالم: محمد صلاح يفرض قانونه في بابارا بارك.. حطم رقم الـ 22 عامًا وأنذر فنربخشه" [level=3] [ref=f3e265]'
+                  - paragraph [ref=f3e266]:
+                    - text: لم يحتج النجم المصري محمد صلاح لأكثر من 10 دقائق ليبطل مفعول ضيفه الاستثنائي نادي مصنع الذخيرة، في ليلة استعاد فيها بريقه الكلاسيكي وساهم في...
+                    - generic [ref=f3e267]: .
+                - generic [ref=f3e268]: قبل يوم واحد
+            - link "1:06 Facebook • اليوم السابع رقم لم يتحقق من قبل.. محمد صلاح يحقق 7 مليارات مشاهدة لطرابزون ... This is an Arabic-language social media video from the outlet 'اليوم السابع' promoting a fictional story about Egyptian footballer Mohamed ... قبل ٥ ساعات" [ref=f3e272] [cursor=pointer]:
+              - /url: /goto?url=CAESuQMBxCJF1y7iZ-KKz3KxYVgSI9KaqKt2r-WozwznYHnmef-HtM9MlNcLNEjzyyWbTcfY94dXddrXRsN0zrYwSMZzSW7flVIWhaecQ2bUf-Au_CCAuid5lgkKlMUlsfwCR-EGElv-w5Qmu6TfaotbpmGANmQ5k7oKl_wAnIr1jP1eVjZZ3fmuiTqPUhlso-iG7N13KxBBnMHL6py1tVD9oy_GrjMOhglw4TJ-IDju8yTpLcflW7ITw09jRxI2BojYQlXVrb05WfddAcZZryZohkdu_8g9i7EeTHxQkR6AdKFdPxT1YudSam3Il5fFf8bwmUpPw7DMgHPfZF4lv2AFhKQ6E9Wybs58L15ZxEhUDL5COJP89bzQ1VPcfWW9UieeyGxbKT15DBEmU3A0fdpDgZEkSWAsFYG-ydy-bdfSmW84Lz9aMOrfDX8Yn4rKSyadPG6cK_FJMwXMqyjhyjl-q9nN2ByiowS_t698PBsvrVnfUv9doqXh77G2gZM8E7y6xAgcu8zk4e4MYBuW6bvRX_GmzBiQFhz2fFCYBai5-67B5wDhXpIH5GePhZxX7O00IBAPFhvUgP-l_zw&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+              - generic [ref=f3e273]:
+                - generic [ref=f3e274]: 1:06
+                - generic [ref=f3e277]:
+                  - generic [ref=f3e282]:
+                    - generic [ref=f3e283]: Facebook •
+                    - text: اليوم السابع
+                  - generic [ref=f3e284]: رقم لم يتحقق من قبل.. محمد صلاح يحقق 7 مليارات مشاهدة لطرابزون ...
+                  - generic [ref=f3e285]: This is an Arabic-language social media video from the outlet 'اليوم السابع' promoting a fictional story about Egyptian footballer Mohamed ...
+                  - generic [ref=f3e287]: قبل ٥ ساعات
+        - generic [ref=f3e292]:
+          - generic [ref=f3e296]:
+            - generic [ref=f3e300]:
+              - generic [ref=f3e302]:
+                - heading "أهم الأخبار" [level=2] [ref=f3e304]
+                - link "تسجيل الدخول للتخصيص" [ref=f3e308] [cursor=pointer]:
+                  - /url: https://accounts.google.com/ServiceLogin?ec=oo-seaport-srp-sp-11135&continue=https://www.google.com/search?q%3DMohamed%2BSalah%26sca_esv%3D4aa8f5131cdfb6cc%26sxsrf%3DAKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438%26ptid%3D11135%26ptt%3D8%26fpts%3D1796674288692
+              - generic [ref=f3e312]:
+                - generic [ref=f3e313]:
+                  - 'link "Goal.com معلومات حول هذه النتيجة في ليلة سقوط مركز العالم: محمد صلاح يفرض قانونه في بابارا بارك.. حطم رقم الـ 22 عامًا وأنذر فنربخشه قبل يوم واحد" [ref=f3e316] [cursor=pointer]':
+                    - /url: /goto?url=CAES6gQBxCJF16lPgKUxheP75nbjOEDA-HUmm5bG3qYVhKrLDP6-Loh58Edf6Kx13134bUjd-uDKkm7cQVXYirlw1nSq9LDE2QhcxTMGrG9_MspyRHhMjGzGFwwDyTwfKY74h-PUypSFIGl68-H1nHmBYjhaEQQuzZu-NALq3_ZcbfYoB66V82CSiKLApsZxMaXXNJO_tlVX2WnBbMP77SRu8TKr6jIwEU3BG442o2Y5co7Jp0QabjTt5_pde1ookVacAa7vHrhY7INNF6OkiDfDYwzRjrf1er5lzReUWVm7higNyJNtpWGpLIWkQqD7lmN-2YRrDsRi8Ho7IDLOVyY1sIOOd4KX05fgon7rg2doCsPYL-VHoqTqA-7-SR9vLE7PGpg_DSbKF5EIbtzBW6PwzcyR8ESEbrSsiXUMUDPNEmSOSXxlYYEQwbF5MCY2L1RVQdcPHE1vTs8zlF0zyI9ZT3YlRFTI573qRbyM4z9PMX5OhMw3vPA8scY89PlAiiXkttMjM5hiMO-TdhZZs59XXbsHLkJ771CUPeei6iro1awGk25O_NYPhxi-jA6adQOS1jiirLDcIl7Y5vFUKeXAjcTQ4IkPEJLoumnIEiL-5E-eepuaj8L2YMAmCTIWCYu4cidJ01aQxJ4_dGjtzloqtPQNmdMYuFW8tTWoMtnDPpNPgLlSDOm5m7QGxpR-vyXWeEF4Xn0A2tWoBDrv3TRTJ2SXHo9l7rejF1cLUcU-qyNIECJxwC_g9idKLm6CKNo20vATOgpjdzaoTmX0SRK8NPZrSYK4GxHx-UpFE2rC6enYENf85r3WT_C83gg&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - generic [ref=f3e321]:
+                      - generic [ref=f3e323]:
+                        - generic [ref=f3e324]: Goal.com
+                        - button "معلومات حول هذه النتيجة" [ref=f3e331]
+                      - 'heading "في ليلة سقوط مركز العالم: محمد صلاح يفرض قانونه في بابارا بارك.. حطم رقم الـ 22 عامًا وأنذر فنربخشه" [level=3] [ref=f3e334]'
+                      - generic: قبل يوم واحد
+                  - link "العربية معلومات حول هذه النتيجة فيديو.. صلاح يعيد أيام ليفربول بهدف خيالي مع طرابزون سبور قبل يوم واحد" [ref=f3e340] [cursor=pointer]:
+                    - /url: /goto?url=CAEShAMBxCJF142N-Rf_TmI16IPzzwSaGDxLmV3aIsxtzGdCJ6r3tTBwI8b8_2u9MhMzMrvvVjMOajUiYMl5q1dKLs1dzwMmeLyH7ejPLgf9kZVSzgRMj6CxEWLAeKeR1KQ8n9tF7qwrXl-3AswsCrHXTPY7R5UtOmW4N3WCdlBIBe7V4sy83zzqU413zZeHNPIbBxtcArpuD1Tcw4dAkLCVaIqRghsvm2quSFXmLLeISr6TNMVlL_0zDsJAZFBbKxS6MH1bB4wL8KEvEEXukjmVQa2LveL_yhBR59tm_xpyhnRz9dW8o3M9SaYA1ssH8VlFYPXLlMEt8RQ4skeRGpIuhiqMGa5y3uJjddqqXareP3QpQTzg6E58Gio9CLMnszRB2JN22A_CIZLU-N6aIaNMCsadsrhZw1AXF_dz8My_Cic7kdqLw-AyafyvGrEWwMtDRt8zUJASAOx3mRaUHwfUQgfNiC-SoQPLP0GotMasWRlKmo266wo0-jx8MGmj2hsG1n34MLY-&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - generic [ref=f3e345]:
+                      - generic [ref=f3e347]:
+                        - generic [ref=f3e348]: العربية
+                        - button "معلومات حول هذه النتيجة" [ref=f3e355]
+                      - heading "فيديو.. صلاح يعيد أيام ليفربول بهدف خيالي مع طرابزون سبور" [level=3] [ref=f3e358]
+                      - generic: قبل يوم واحد
+                - generic [ref=f3e361]:
+                  - link "آخر خبر معلومات حول هذه النتيجة فاته القطار.. محمد صلاح يتأخر لـ7 ثوان عن تحقيق رقم تاريخي (فيديو) قبل ٢١ ساعة" [ref=f3e364] [cursor=pointer]:
+                    - /url: /goto?url=CAESXQHEIkXXOybyE5uRvgntPfsBaICYoryPfMDeQxDj96QuzwVo_ptwTzZEmw_S192F9MnrhmGPy4HymNFGRSjmTki6XC1svXLAk8ldUy-S13MkgXGkBKj1VujY-hp7dw&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - generic [ref=f3e369]:
+                      - generic [ref=f3e371]:
+                        - generic [ref=f3e372]: آخر خبر
+                        - button "معلومات حول هذه النتيجة" [ref=f3e379]
+                      - heading "فاته القطار.. محمد صلاح يتأخر لـ7 ثوان عن تحقيق رقم تاريخي (فيديو)" [level=3] [ref=f3e382]
+                      - generic: قبل ٢١ ساعة
+                  - 'link "Goal.com معلومات حول هذه النتيجة الدقيقة 9 الحاسمة: لا تتعجل بالاحتفال يا صلاح .. فطرابزون لم يعترف بدخولك قائمة رونالدو وإبراهيموفيتش \"التاريخية\"! قبل يوم واحد" [ref=f3e387] [cursor=pointer]':
+                    - /url: /goto?url=CAES9QQBxCJF10S4EqVCowCg5-J2Pf0vusd1rFrTR9HNVTvNY2RifKczaMoyLQzXjY9sj5fdNqU_8UKCl67qDoCXnaq831g5pSBBBsJz9T3nybaTro2zTN1gyifYl71VSuSSdEJZFIih1n-m61qnDaVRjOBbvx4aoPhCqIcn5XLPG3fILS1N0lIQp0eC6quvRY-q6TO0nY3bgU7pUthda4hm-s0wW2sgCrgApU3jemUlabfiSjEcXIZLlflWg5z4gYwjqiL2GBTHq0DEj5nuJCh6IVRjEZtWNQOGQgyz_-pT8YhtZlSoCGhYoJ9eDoZmtELW3NG_bnA2KUi7SeBOnyEfRfhq76zC6oPHqR2Qry84Brrq6VJQZzC4djtHkQKJurPO51TJi2vK5EbJ0PmGC4ZbeePfhdrw6KRcXsOq3q03IJvG1eBM-mIhg7p2VizlSjHE1G5TiO99Njwfm8Mi20H4aUBKHnuWD5xJ0x67ttKGoS8VtwWy5zCtwAruxiGMFRhqwXU5ytJD6OHt79J9WtH5bM5gJ441xSkonpMOe-bLCJR6qwnXYJniV8KuAej7MM9ReXRRqaBorjZH7YyqFACOMTSHQQsq6arixwdI_n_ulI5pYxJHRrDTiJswyo6L32BpJqe1RDaSh1zd68CGD_iPxZ1xL-gNV8hswF86OEtjFz1eXkpGCWjRGSanOXdnk3U5oByDZMHhTiWzWGWCrP_X3ZuPDKJSYZT3oYFBB8HZztZEUNTQMTXKnZ_9eAe8SV91iV6Zv4OqdHEvDyvx2MqB9_QYJSmjlSGUiU7a3z_ciz17SU3yA4ElgkPiRmbuYrQ55xSP_2_GpA&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - generic [ref=f3e392]:
+                      - generic [ref=f3e394]:
+                        - generic [ref=f3e395]: Goal.com
+                        - button "معلومات حول هذه النتيجة" [ref=f3e402]
+                      - 'heading "الدقيقة 9 الحاسمة: لا تتعجل بالاحتفال يا صلاح .. فطرابزون لم يعترف بدخولك قائمة رونالدو وإبراهيموفيتش \"التاريخية\"!" [level=3] [ref=f3e405]'
+                      - generic: قبل يوم واحد
+              - generic [ref=f3e407]:
+                - heading "المزيد من النتائج الإخبارية" [level=2] [ref=f3e411]
+                - generic [ref=f3e415]:
+                  - 'link "اليوم السابع معلومات حول هذه النتيجة إعلام تركيا: محمد صلاح يقترب من كتابة قصة تاريخية مع طرابزون (فيديو) قبل ٣ أيام" [ref=f3e418] [cursor=pointer]':
+                    - /url: /goto?url=CAES7wIBxCJF11yqgrnATxuIEpXQz-LE8dWU3W5KodSNFusPfUFaRzDn4PIf0Rgq6wCvQYszTVsXGIM-82_7yoZ8FNemENZNC9rFuPqBaDJjPg_k5ZPWUShg5cd4OXkCN-mmXjGsB3_apKWjtEdZS6qWrox3uUPs2N6wQElIVw2b3vs-rCTJEIEcYmszSJIFGL3QuB6EqfjCov0KF01Wa22OYXL2mGkFo408VZOvKeIEvxuUu6V_rHPEx-vQ8Jk0eAhtIvYXwkMu_1gpJAFd8wGn-kASY2-_LpIFVGFx8WkTNBaF08VLACeHVxkjsJHyr5cEPcPpXnFwwd3784lkNXTIGWNO3hYBDD2aTtspZLZaR93dMirUATqt-nH_S_qTzvOlVnbsJwCuoMxm1yEbZp52LCGaGJmdImZeHmH7yzuhyWpVBBcKRcWTPETw3fwfIpskPy2Yng4o4DXx_BDdgqxZxGDMPwSSN9vIzmS7FKkyYhfM&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - generic [ref=f3e423]:
+                      - generic [ref=f3e425]:
+                        - generic [ref=f3e426]: اليوم السابع
+                        - button "معلومات حول هذه النتيجة" [ref=f3e433]
+                      - 'heading "إعلام تركيا: محمد صلاح يقترب من كتابة قصة تاريخية مع طرابزون (فيديو)" [level=4] [ref=f3e436]'
+                      - generic: قبل ٣ أيام
+                  - link "القاهرة 24 معلومات حول هذه النتيجة حبًا في الفرعون المصري.. أسرة تركية تختار اسم محمد صلاح لمولودها الجديد قبل ٣٠ دقيقة" [ref=f3e441] [cursor=pointer]:
+                    - /url: /goto?url=CAESWgHEIkXXbt0oGsG0m2HzN_l50G6zAPIMJCrvKr5UF0xRuAZFAXJUrx-Zhnszj-gbzB7kbKfxCGmskcIOQJMQHF-_O8pR1J_X4C6UMRcxnTAfhseolem-ZwQQ4g&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - generic [ref=f3e446]:
+                      - generic [ref=f3e448]:
+                        - generic [ref=f3e449]: القاهرة 24
+                        - button "معلومات حول هذه النتيجة" [ref=f3e456]
+                      - heading "حبًا في الفرعون المصري.. أسرة تركية تختار اسم محمد صلاح لمولودها الجديد" [level=4] [ref=f3e459]
+                      - generic: قبل ٣٠ دقيقة
+              - link "مزيد من الأخبار" [ref=f3e462] [cursor=pointer]:
+                - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=Mohamed+Salah&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQt8YBKAJ6BAhoEAU
+                - separator [aria-hidden] [ref=f3e463]
+            - generic [ref=f3e472]:
+              - generic [ref=f3e478]:
+                - heading "لمحة" [level=3] [ref=f3e481]
+                - generic [ref=f3e486]:
+                  - generic [ref=f3e490]:
+                    - heading "الوصف" [level=3] [ref=f3e491]
+                    - generic [ref=f3e492]: محمد صلاح حامد محروس غالي هو لاعب كرة قدم مصري محترف، يلعب حالياً في مركز الجناح الأيمن مع نادي طرابزون سبور الذي ينافس في الدوري التركي الممتاز، وقائد منتخب مصر حالياً.
+                    - link "ويكيبيديا" [ref=f3e494] [cursor=pointer]:
+                      - /url: /goto?url=CAESigEBxCJF184T2DzO6s6CVCKfPxPHHjzQ2BPFY6RQoLSF7EIyTAjEYAUm2aS4Mnv3OH48dm4c2-oFaJPgcmtmhePH2uiH29Q_VH5ZVNSJ27t0ubmaQQL3E_VoAR2CF3_VBj2DAstNGzib5FVevbc35sv1Do4pyAQWntVTkN97Nmflkt1lEtY2CukOmfw&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                  - generic [ref=f3e496]:
+                    - generic [ref=f3e500]:
+                      - generic [ref=f3e501]: تاريخ ومكان الميلاد
+                      - generic [ref=f3e503]:
+                        - text: 15 يونيو 1992 (العمر 34 سنة)،
+                        - link "نجريج" [ref=f3e504] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%86%D8%AC%D8%B1%D9%8A%D8%AC&si=AE1YtOpLFIjWoO23UORO4JmRx6DpEt8HHZMUm7UlNzL-QdZUgma4Pem_6FIX1pyvYbxTqF42UOJMHw0XFzB-e8RLu3couK_Tk5q5KEXuWoJONNdq7gVvvol8FZBC1co4I9JNBXDKA3BWxlVVm9vaS7kf2tj9jVpE_0KBURyKRg_YX8G0XmG5BG8DLu_gOwYU8daOrpVuAnPykhVI44IH3tYHmj0IRWIpxw%3D%3D&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQmxN6BAgmEAI
+                    - generic [ref=f3e508]:
+                      - generic [ref=f3e509]: الجوائز
+                      - generic [ref=f3e511]:
+                        - link "لاعب العام في أفريقيا" [ref=f3e512] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%84%D8%A7%D8%B9%D8%A8+%D8%A7%D9%84%D8%B9%D8%A7%D9%85+%D9%81%D9%8A+%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgUyVOA2TGTNjo5GoyBUBrBFnycdIaWU_4bGFLRWcWGhIkaExOlzOXQ2-IUvVIVQDcUFTyGEGD3PjAHRgvZbe-BDGIxyjcfDdDvQMtU_ueQNKzVDrc7BmgAFn9uhTMkJXCfoePYgkJ2eqcbLATs1f0EIxwb9MPUthJse3grAVmRMY1D_I8U1VzFXP00C1I7CemzyCOWQI1xTHm-iq867ZyWJ3Ocqhh37pkV2oKag1kQ2xRdsliLGSc3JvQB7GDXT2UrCaEde4%3D&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQmxN6BAgkEAI
+                        - text: ·
+                        - link "عرض المزيد" [ref=f3e513] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%85%D8%AD%D9%85%D8%AF+%D8%B5%D9%84%D8%A7%D8%AD+%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%A6%D8%B2&stick=H4sIAAAAAAAAAOPgE-LSz9U3yDIuik_K1pLNTrbSTyxPLEqBkPHlmXl5qUVWYE7xIlaFm6031gLxeoUbW2-23Fh-Y63CjeVAxpqbHUDOshubAIOkTQlQAAAA&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ44YBegQIJBAD
+                    - generic [ref=f3e518]:
+                      - generic [ref=f3e519]: الفرق الحالية
+                      - generic [ref=f3e521]:
+                        - link "طرابزون سبور" [ref=f3e522] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86+%D8%B3%D8%A8%D9%88%D8%B1&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU20CWVSZrC6RksS3CsjJG3OtWJLoznLQlSpUuxaiMdzalF6zp4zF147jpk-x__V7qGiHklLmI330UZdU4ogZe3dj4_pgeYjm3RH7MjdWQmKeoGPs8rBn1WxyOnQ3d3xbWT6l5AOwrFlNtT1XDBbi7eKoPaCg4ZXXi7OJcFmI-z5BEURNh_jq9T2pXPi39oCyk2f2hqtJxlQ9azQVhxr4w8VHOBExZEeWsaR6S8mcAhDqbFbyOw%3D%3D&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQmxN6BAglEAI
+                        - text: (#10)،
+                        - link "منتخب مصر لكرة القدم" [ref=f3e523] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%85%D9%86%D8%AA%D8%AE%D8%A8+%D9%85%D8%B5%D8%B1+%D9%84%D9%83%D8%B1%D8%A9+%D8%A7%D9%84%D9%82%D8%AF%D9%85&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU9g_Pxirq2J6iaINylkjstuxhDN1szmE-Xt566LPS9ubsT4JEgbHw08Xy39gH3S0iW9hQknt8P0ye8iBROF1dNoAVldS1tESybnYYzfh9g_3qExY24b2fz2HYLQmYXMce8nPput50KtJjssCty5N4EQohDvRf4rQZLSbKqKngoB1wMNFU_neuQ_zoGk56cZEUTiKccnO8ERPHxPfEJJGipB4f_7SteMZIOjTfA07IrIe8Q7UPDyt0v8k2SHhdZxYqXZT0Lc%3D&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQmxN6BAglEAM
+                        - text: (#10)
+                    - generic [ref=f3e527]:
+                      - generic [ref=f3e528]: الزوجة
+                      - generic [ref=f3e530]:
+                        - link "ماجي صادق" [ref=f3e531] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%85%D8%A7%D8%AC%D9%8A+%D8%B5%D8%A7%D8%AF%D9%82&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpj7eWwiG-mxcfDjt5b-vLWkLiiYCy71kSy0u-4VmISyTFoQA0cxxpmG5fLoJzIjV6Dwihnt_CqCAjlgNOy_ko0ndceUr-_-NaJGtkHwZr_726oNjfihzDCq4Bfy8GFtNzG5QqQ08ioK8P62xP5B1v2kEOUfU3OGDti4JMVoOsGLPBoj-Cdg%3D%3D&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQmxN6BAgjEAI
+                        - text: (متزوج 2013)
+                    - generic [ref=f3e535]:
+                      - generic [ref=f3e536]: الترشيحات
+                      - generic [ref=f3e538]:
+                        - link "لاعب العام في أفريقيا" [ref=f3e539] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%84%D8%A7%D8%B9%D8%A8+%D8%A7%D9%84%D8%B9%D8%A7%D9%85+%D9%81%D9%8A+%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgUyVOA2TGTNjo5GoyBUBrBFnycdIaWU_4bGFLRWcWGhIkaExOlzOXQ2-IUvVIVQDcUJHXNOxKhofKPc0iaYoxpASiXGsybZRy9gZAaqZoRUDM28ouADb6dg5llTtrhk9NC8B2ZcyUjFWy20T_ngOLLxc1Am0KCLVJWcKlaL-JpKBtuB8XTdKNIJ5O0Y_PYVcoBzKg27oVy4_oWZEo6FgEb3nYd031JFYVLiiYYAmYsfA4Xl05uTpZvqIVbQKBofuoOkHfe0RBYuyc8YpfEAY4PpFR8I7a&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQmxN6BAgiEAI
+                        - text: ،
+                        - link "جائزة أفضل لاعب في إنجلترا" [ref=f3e540] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9+%D8%A3%D9%81%D8%B6%D9%84+%D9%84%D8%A7%D8%B9%D8%A8+%D9%81%D9%8A+%D8%A5%D9%86%D8%AC%D9%84%D8%AA%D8%B1%D8%A7&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgUyZCOw_swQ3yyWOfU5XHSlc_8UpGGvo_GjBgXRMWT3RpyAlvCAkON0OY3B6C4x_rgmD5brc54RsrfIILwq_AIdy-UOEZUCOjbh6ReXb6sqQ8-0RkGCu6E2bM_MKVF_Et4phw5udfBw-xz9bID4OkHFc7OC-CCOQxFDGIxc0aCdZUG1EPfv4sPenrWFi-k2vZIoabSHWjea0yrmtjRQ4iIuTX3R3r7P1r3mTq9O2h9L9KqGVYuu-u98wqrmUME2PzOpuRWQ3GRxSP0Yq3L9tFevqfeDei&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQmxN6BAgiEAM
+                        - text: ·
+                        - link "عرض المزيد" [ref=f3e541] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%85%D8%AD%D9%85%D8%AF+%D8%B5%D9%84%D8%A7%D8%AD+%D8%A7%D9%84%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD%D8%A7%D8%AA&stick=H4sIAAAAAAAAAOPgE-LSz9U3yDIuik_K1lLKTrbSTyxPLEqBkPHlmXl5qUVWefm5mXmJJZn5ecWLWFVutt5YC8TrFW5svdlyY_mNtQo3lgMZq25svLHlZteNtUChVQDzDhBPWQAAAA&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ44YBegQIIhAE
+                    - generic [ref=f3e546]:
+                      - generic [ref=f3e547]: الطول
+                      - generic [ref=f3e548]: 1.75 م
+                    - generic [ref=f3e553]:
+                      - generic [ref=f3e554]: الأشقاء
+                      - generic [ref=f3e556]:
+                        - link "نصر صلاح" [ref=f3e557] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%86%D8%B5%D8%B1+%D8%B5%D9%84%D8%A7%D8%AD&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpj4w5TXfs6tWGiwGxz67uHjhseTxDQiNzR4ZMLvZTYUjpcwqQXQrcV-aH3T3_PB118q526MoWYOJoVuHbro9wL0GQ3WFyiEdvUCQ2FPNu6BoQ4yYIyo5DNBRqXSRrNe6OEF_m4dUIhY6yS04UKp4fT8_IyHsQT1tijdjCAxjcJ4P0QMD3zKsb09oQ5xJ7IdDR-SHWIWrEcTqsWoB3yeStwDyWir1fZgm_nIhTFnUZgOWvcRnvkA%3D%3D&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQmxN6BAghEAI
+                        - text: ،
+                        - link "رباب صلاح" [ref=f3e558] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D8%B1%D8%A8%D8%A7%D8%A8+%D8%B5%D9%84%D8%A7%D8%AD&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpj1B1_kveENxizk453Q4UVT4CKrYEajkpMT5QIx3sVXuwEoMb7OC4OJhETOB7SVnp-ryQTE3U5xxO3UIPeb72cvgZIQg5bmmECip1BC9CCbBmbNPjJWF8z5Vg_OL6YgkqMrtm-ztNTC6FP_6NcUNt4tzRhXmBehGgHPLb32lXlOlqo0bTVpAMrWA23fCqow7vKktiGk8BZK_lybe-Tqthi1Fm5izAh3b8jjQlu2IHfIq9T9gB1A%3D%3D&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQmxN6BAghEAM
+                - button "إرسال ملاحظات" [ref=f3e561] [cursor=pointer]
+              - generic [ref=f3e564]:
+                - generic [ref=f3e566]:
+                  - heading "فيديوهات" [level=2] [ref=f3e567]
+                  - button "معلومات حول هذه النتيجة" [ref=f3e572] [cursor=pointer]
+                - generic [ref=f3e578]:
+                  - generic [ref=f3e585]:
+                    - generic [ref=f3e586]:
+                      - link [ref=f3e588] [cursor=pointer]:
+                        - /url: /goto?url=CAESZgHEIkXXb4i7RQTKpsmRKD1EfyQtlyKuj--hTdBKmncKAAjbWuvWOgwyKT7bGFIAKYb5Hr1MzimokWGUI_jtoNeNuHBWnvW9qw5TWnrS3kHl6hR-I6WcGHxcmJ28XeaUHxXHE8Tgvw&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                        - heading "Mohamed Salah leads Trabzonspor to a crushing 3-0 victory ... YouTube Ahmed Waheed قبل يوم واحد" [level=3] [ref=f3e589]:
+                          - generic [ref=f3e590]: Mohamed Salah leads Trabzonspor to a crushing 3-0 victory ...
+                          - generic [ref=f3e594]:
+                            - generic [ref=f3e595]:
+                              - text: YouTube
+                              - generic [ref=f3e596]: · Ahmed Waheed
+                            - generic [ref=f3e597]: قبل يوم واحد
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic [aria-hidden]:
+                                - text: YouTube
+                                - generic: · Ahmed Waheed
+                          - button "معلومات حول هذه النتيجة" [ref=f3e601] [cursor=pointer]
+                    - button "‪Mohamed Salah leads Trabzonspor to a crushing 3-0 victory ...‬‏ من قِبل ‪Ahmed Waheed‬‏ على ‪YouTube‬‏. التشغيل على Google. 13:06" [ref=f3e606] [cursor=pointer]:
+                      - generic [ref=f3e616]: 13:06
+                  - generic [ref=f3e626]:
+                    - generic [ref=f3e627]:
+                      - link [ref=f3e629] [cursor=pointer]:
+                        - /url: /goto?url=CAESuQMBxCJF1y7iZ-KKz3KxYVgSI9KaqKt2r-WozwznYHnmef-HtM9MlNcLNEjzyyWbTcfY94dXddrXRsN0zrYwSMZzSW7flVIWhaecQ2bUf-Au_CCAuid5lgkKlMUlsfwCR-EGElv-w5Qmu6TfaotbpmGANmQ5k7oKl_wAnIr1jP1eVjZZ3fmuiTqPUhlso-iG7N13KxBBnMHL6py1tVD9oy_GrjMOhglw4TJ-IDju8yTpLcflW7ITw09jRxI2BojYQlXVrb05WfddAcZZryZohkdu_8g9i7EeTHxQkR6AdKFdPxT1YudSam3Il5fFf8bwmUpPw7DMgHPfZF4lv2AFhKQ6E9Wybs58L15ZxEhUDL5COJP89bzQ1VPcfWW9UieeyGxbKT15DBEmU3A0fdpDgZEkSWAsFYG-ydy-bdfSmW84Lz9aMOrfDX8Yn4rKSyadPG6cK_FJMwXMqyjhyjl-q9nN2ByiowS_t698PBsvrVnfUv9doqXh77G2gZM8E7y6xAgcu8zk4e4MYBuW6bvRX_GmzBiQFhz2fFCYBai5-67B5wDhXpIH5GePhZxX7O00IBAPFhvUgP-l_zw&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                        - heading "رقم لم يتحقق من قبل.. محمد صلاح يحقق 7 مليارات مشاهدة لطرابزون ... Facebook اليوم السابع قبل ٥ ساعات" [level=3] [ref=f3e630]:
+                          - generic [ref=f3e631]: رقم لم يتحقق من قبل.. محمد صلاح يحقق 7 مليارات مشاهدة لطرابزون ...
+                          - generic [ref=f3e635]:
+                            - generic [ref=f3e636]:
+                              - text: Facebook
+                              - generic [ref=f3e637]: · اليوم السابع
+                            - generic [ref=f3e638]: قبل ٥ ساعات
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic [aria-hidden]:
+                                - text: Facebook
+                                - generic: · اليوم السابع
+                          - button "معلومات حول هذه النتيجة" [ref=f3e642] [cursor=pointer]
+                    - link "رقم لم يتحقق من قبل.. محمد صلاح يحقق 7 مليارات مشاهدة لطرابزون ... من قِبل اليوم السابع على ‪Facebook‬‏. التشغيل على ‪Facebook‬‏. 1:06" [ref=f3e647] [cursor=pointer]:
+                      - /url: /goto?url=CAESuQMBxCJF1y7iZ-KKz3KxYVgSI9KaqKt2r-WozwznYHnmef-HtM9MlNcLNEjzyyWbTcfY94dXddrXRsN0zrYwSMZzSW7flVIWhaecQ2bUf-Au_CCAuid5lgkKlMUlsfwCR-EGElv-w5Qmu6TfaotbpmGANmQ5k7oKl_wAnIr1jP1eVjZZ3fmuiTqPUhlso-iG7N13KxBBnMHL6py1tVD9oy_GrjMOhglw4TJ-IDju8yTpLcflW7ITw09jRxI2BojYQlXVrb05WfddAcZZryZohkdu_8g9i7EeTHxQkR6AdKFdPxT1YudSam3Il5fFf8bwmUpPw7DMgHPfZF4lv2AFhKQ6E9Wybs58L15ZxEhUDL5COJP89bzQ1VPcfWW9UieeyGxbKT15DBEmU3A0fdpDgZEkSWAsFYG-ydy-bdfSmW84Lz9aMOrfDX8Yn4rKSyadPG6cK_FJMwXMqyjhyjl-q9nN2ByiowS_t698PBsvrVnfUv9doqXh77G2gZM8E7y6xAgcu8zk4e4MYBuW6bvRX_GmzBiQFhz2fFCYBai5-67B5wDhXpIH5GePhZxX7O00IBAPFhvUgP-l_zw&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                      - generic [ref=f3e654]: 1:06
+                  - generic [ref=f3e662]:
+                    - generic [ref=f3e663]:
+                      - link [ref=f3e665] [cursor=pointer]:
+                        - /url: /goto?url=CAESZgHEIkXXxzTa2W0FwnunIt95LUGUYZbPhPXmln_-ZtsiJgt5CfOrxrERAorue2RcpZrdAEzX-DVaO_R4jm6MDK_5gaSF8iWixYixYELHuF79wCrAiwjEh80CUOEa3j2SsmALrKvb_w&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                        - heading "What Mohamed Salah told his coach and Reis's surprise ... YouTube بروف الكورة Ahmed samir قبل ١٦ ساعة" [level=3] [ref=f3e666]:
+                          - generic [ref=f3e667]: What Mohamed Salah told his coach and Reis's surprise ...
+                          - generic [ref=f3e671]:
+                            - generic [ref=f3e672]:
+                              - text: YouTube
+                              - generic [ref=f3e673]: · بروف الكورة Ahmed samir
+                            - generic [ref=f3e674]: قبل ١٦ ساعة
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic [aria-hidden]:
+                                - text: YouTube
+                                - generic: · بروف الكورة Ahmed samir
+                          - button "معلومات حول هذه النتيجة" [ref=f3e678] [cursor=pointer]
+                    - button "‪What Mohamed Salah told his coach and Reis's surprise ...‬‏ من قِبل ‫بروف الكورة Ahmed samir‬‎ على ‪YouTube‬‏. التشغيل على Google. 14:01" [ref=f3e683] [cursor=pointer]:
+                      - generic [ref=f3e693]: 14:01
+                - link "عرض جميع الفيديوهات" [ref=f3e701] [cursor=pointer]:
+                  - /url: /search?sca_esv=4aa8f5131cdfb6cc&udm=vids&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=Mohamed+Salah&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8ccDKAJ6BAhVEAU
+                  - separator [aria-hidden] [ref=f3e702]
+                  - generic [ref=f3e703]: عرض الكل
+            - generic [ref=f3e709]:
+              - generic [ref=f3e715]:
+                - heading "الملفات الشخصية" [level=3] [ref=f3e718]
+                - generic [ref=f3e720]:
+                  - link "محمد صلاح إنستغرام" [ref=f3e724] [cursor=pointer]:
+                    - /url: /goto?url=CAESXAHEIkXXCziNq0VyHluM7mGX5InK3pzU6GGEZA5gRXP-x3pnmFA0QR85lQ0ddlpoYF2l1y6XLLh3k7ahfAp382-4ik9DAs6Vt_U5ws0a_nGrcRdZao5AqKY8oPyj&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - generic [ref=f3e725]:
+                      - generic "محمد صلاح" [ref=f3e727]
+                      - generic [ref=f3e729]: إنستغرام
+                  - link "محمد صلاح فيسبوك" [ref=f3e734] [cursor=pointer]:
+                    - /url: /goto?url=CAESXQHEIkXX1XkI0DubSxRAKeF3k1GGul97aFD7V-ow8ybktwt5SfWkmetuAdoKAOzoBMhRJH8heCrwrASvPKX5URTlJPy7WK9Fp7u2Frwrny0k4kGW0z3hJhAfUVgifg&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - generic [ref=f3e735]:
+                      - generic "محمد صلاح" [ref=f3e737]
+                      - generic [ref=f3e739]: فيسبوك
+                  - link "محمد صلاح X (Twitter)" [ref=f3e744] [cursor=pointer]:
+                    - /url: /goto?url=CAESVgHEIkXXXdRKfSxtzGSP1sSKSi3RQW4YKpMfmyBSdk4OuHAjL0O0jqxpNWtUh2bhlj-ruDRDB7UEsWH5SrdWYkk6HZMSkxfzU-575rK8P40Etc1v_hSD&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - generic [ref=f3e745]:
+                      - generic "محمد صلاح" [ref=f3e747]
+                      - generic [ref=f3e749]: X (Twitter)
+              - generic [ref=f3e752]:
+                - heading "نتائج البحث على الويب" [level=2] [ref=f3e753]
+                - generic [ref=f3e754]:
+                  - generic [ref=f3e757]:
+                    - link "Mohamed Salah (@mosalah) • Instagram photos and videos Instagram · mosalah أكثر من ٦٧٫٧ مليون متابع" [ref=f3e759] [cursor=pointer]:
+                      - /url: /goto?url=CAESYwHEIkXXlNci_QqDdVpkivb3PrYXcJe8VJ_SDbS_Vs7PA3CgUtLm8uc3PHzWMyjFH6UcoswynI7ofnhck-1vz2LWUfn9mKjU_eyyaABOYH4sZabxwTIe7vcuB7zzFCO0isSp6Q&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                      - heading "Mohamed Salah (@mosalah) • Instagram photos and videos" [level=3] [ref=f3e760]
+                      - generic [ref=f3e766]:
+                        - generic [ref=f3e767]: Instagram · mosalah
+                        - generic [ref=f3e769]: أكثر من ٦٧٫٧ مليون متابع
+                    - button "معلومات حول هذه النتيجة" [ref=f3e775] [cursor=pointer]
+                  - generic [ref=f3e780]: Nothing in my career ever came easy. Bad nights and disappointments are part of football, and I have learned to turn them into motivation and into trophies.
+            - generic [ref=f3e782]:
+              - generic [ref=f3e785]:
+                - heading "تم البحث أيضًا عن" [level=3] [ref=f3e787]
+                - generic [ref=f3e792]:
+                  - list [ref=f3e793]:
+                    - listitem [ref=f3e795]:
+                      - generic [ref=f3e796]:
+                        - link "عمر مرموش متداول" [ref=f3e797] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpj3XKNRhE6zot89NQL0j1AgWz2Ltzik3XO1hbqPh8sCfxtT5d4QvOI2ouZFWBrJI-npXHeTlckx_2hOrb5sxZ4d8Kdu4wl2VZ9qwLT5-WY-v5klAcPml57mVW0YaGSs7nU1a2EdQbX7mTm98RiVz4rHSu8UtkhOct_g4MiRJXRy-YFVn93w%3D%3D&q=%D8%B9%D9%85%D8%B1+%D9%85%D8%B1%D9%85%D9%88%D8%B4&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQs9oBKAB6BAgbEAY
+                        - generic [ref=f3e801]:
+                          - heading [level=3] [aria-hidden] [ref=f3e802]:
+                            - generic [ref=f3e803]: عمر مرموش
+                          - generic [ref=f3e805]: متداول
+                    - listitem [ref=f3e808]:
+                      - generic [ref=f3e809]:
+                        - link "ماجي صادق" [ref=f3e810] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpj7eWwiG-mxcfDjt5b-vLWkLNMi-YDAWGI-sEFjpZryVtrdkeRdq9ftJUKwnxx3rfO9lB6OUYPTDhmLngy_ncz-ulQLifZVuMhQY3JewR8sRIzzlzJnWxP21sWDF8aO7Pq0CNK-c4WRoZrDtu76G8aiTLg02XIXKfU7rJBlb8qNrskGIQeA%3D%3D&q=%D9%85%D8%A7%D8%AC%D9%8A+%D8%B5%D8%A7%D8%AF%D9%82&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQs9oBKAB6BAgbEAo
+                        - heading [level=3] [aria-hidden] [ref=f3e815]:
+                          - generic [ref=f3e816]: ماجي صادق
+                    - listitem [ref=f3e818]:
+                      - generic [ref=f3e819]:
+                        - link "فيرجيل فان دايك" [ref=f3e820] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&si=AE1YtOpYlMP-vGLOpX3-jqVKriI1ZSPgSD1yHkLMGBNlL3t3zkZaLuplrWB4gAK-mTAA1GYH3zgIf_Jx64MOQXVmlqiieXR1v4UKPKJf0mLBbDhI5OUE5MNDsae6-3rf69BRRyRa-qPAfYcxc34WWi04M06swKqEgIE3mNqEbax6iPc9iLex7OVAIx6GqDdRht_wdgf_zblpAvt1O1SQIc6SkOYPGA6uSD1iuZxFeQK4ooUC4axZZhc%3D&q=%D9%81%D9%8A%D8%B1%D8%AC%D9%8A%D9%84+%D9%81%D8%A7%D9%86+%D8%AF%D8%A7%D9%8A%D9%83&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQs9oBKAB6BAgbEA4
+                        - heading [level=3] [aria-hidden] [ref=f3e825]:
+                          - generic [ref=f3e826]: فيرجيل فان دايك
+                  - link "عرض المزيد" [ref=f3e828] [cursor=pointer]:
+                    - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%85%D8%AD%D9%85%D8%AF+%D8%B5%D9%84%D8%A7%D8%AD&stick=H4sIAAAAAAAAAONgFuLSz9U3yDIuik_KVkJiawkGZ6aklidWFvulVpQEl6QWFP9iFLux4sbamx03Vivc2HBj-Y1VCje23my5sXIRq-DNVqBE6431EJHlN9beYpNkcJPMzSsvttE4d8JujdLd5Sdn7bp9JXixsQAAleJibHYAAAA&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQzO0BKAR6BAgbEBQ
+              - generic [ref=f3e837]:
+                - generic [ref=f3e840]:
+                  - link "محمد صلاح - ويكيبيديا Wikipedia https://en.wikipedia.org › wiki › Mohamed_Salah" [ref=f3e842] [cursor=pointer]:
+                    - /url: /goto?url=CAESrAEBxCJF1wY96MVLEp1SwG_15QbHLbPzQSJUlGct5qYF9aEV6TsSDm6kQbFLQNudNwa4JmYu_3eRkhl7ZvzSiYIOCMTR1OUyYtWrcrS7ZQhdf6DwfeUmBbhy27QGaAk8UNEWSjo9ghLWciGgOqQVjCPqUot659FSQAyIuztke-ZLMcJPa8KOMfpg-VL4m95tYgFH6uSvFGb_WlrV-uuxSFPMhaUiOSRqDpYKKVSh&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - heading "محمد صلاح - ويكيبيديا" [level=3] [ref=f3e843]
+                    - generic [ref=f3e849]:
+                      - generic [ref=f3e850]: Wikipedia
+                      - generic [ref=f3e853]:
+                        - text: https://en.wikipedia.org
+                        - generic [ref=f3e854]: › wiki › Mohamed_Salah
+                  - button "معلومات حول هذه النتيجة" [ref=f3e859] [cursor=pointer]
+                - generic [ref=f3e864]:
+                  - generic [ref=f3e867]:
+                    - text: محمد صلاح حامد محروس غالي (مواليد 15 يونيو 1992) هو
+                    - emphasis [ref=f3e868]: لاعب كرة قدم مصري محترف
+                    - text: ، يلعب كجناح أيمن لنادي طرابزون سبور في الدوري التركي الممتاز ، وقائد المنتخب المصري ...
+                  - generic [ref=f3e873]:
+                    - generic [ref=f3e878]: تمت الترجمة من خلال Google ·
+                    - button "عرض النص الأصلي (English)" [ref=f3e879] [cursor=pointer]
+                - link [aria-hidden] [ref=f3e882] [cursor=pointer]:
+                  - /url: /goto?url=CAESrAEBxCJF1yDZrmv9YXfy4CbIwGqKcgiIoUoiNhEIu8tYHMdS1TqeI-8MXdAecnEM8O2DDyvJ2Hx7YNXwnC4v0DZCA5qB7Q4KG3nk08B0bIJs5ZkNHELjUOs0DWQGOSssvD3dW0WBPRdrEWZF-Q-UE55ymjus2DDEYchFGnZBihCmIvihvWklcungUwLhIBv3UcinK0ITnagsmEMDZzg-erJXAEfe7RXUgBwmd7Tz&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+            - generic [ref=f3e889]:
+              - heading "أسئلة أخرى" [level=2] [ref=f3e891]
+              - generic [ref=f3e892]:
+                - button "كم تبلغ ثروة محمد صلاح حالياً؟" [ref=f3e898] [cursor=pointer]
+                - button "هل محمد صلاح مسيحي أم مسلم؟" [ref=f3e912] [cursor=pointer]
+                - button "ما هو ترتيب محمد صلاح عالمياً؟" [ref=f3e926] [cursor=pointer]
+                - button "Mohamed Salah بيلعب أين؟" [ref=f3e940] [cursor=pointer]
+            - generic [ref=f3e950]:
+              - heading "نتائج البحث على الويب" [level=2] [ref=f3e951]
+              - generic [ref=f3e952]:
+                - generic [ref=f3e955]:
+                  - link "Mohamed Salah‎‏ ‏‎(@momosalah) Facebook · Mohamed Salah أكثر من ١٩٫٣ مليون متابع" [ref=f3e957] [cursor=pointer]:
+                    - /url: /goto?url=CAESawHEIkXXiBvqlAek5YtQKn4fPqoFqwG7Prz4B8VBOXpwKahUWTwTCTd9sEx3GQYBGvTrheWUeB2RL3KOVrmybvBzcDCvTaYICGAzxigALXCRgzLLAHZXuLVBiHE_WDropSzToJ1-tWxSqUB0&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - heading "Mohamed Salah‎‏ ‏‎(@momosalah)" [level=3] [ref=f3e958]
+                    - generic [ref=f3e964]:
+                      - generic [ref=f3e965]: Facebook · Mohamed Salah
+                      - generic [ref=f3e967]: أكثر من ١٩٫٣ مليون متابع
+                  - button "معلومات حول هذه النتيجة" [ref=f3e973] [cursor=pointer]
+                - generic [ref=f3e980]:
+                  - emphasis [ref=f3e981]: Mohamed Salah
+                  - text: "‎‏. ‏‏١٩٬٣٣٩٬٧٢٨‏ متابعًا · يتحدث ‏٨١٬٤١١‏ عن هذا‏. ‏‎Twitter: MoSalah Instagram: mosalah‎‏"
+                - link "صور \"Mohamed Salah\" من \"www.facebook.com\"" [ref=f3e983] [cursor=pointer]:
+                  - /url: /goto?url=CAESawHEIkXXJSfyO3umzcT5laXKwKZhSM9dRhwAZwLRZFBjopi4N2aha9v1DN5KTx45XMFlq3Z39dvuf5KiwDhgUGedhpeQwXq9_kg6k6oJ5--LKDOCiNqFGzkry8uwVX_lhCjhwu2Cevx9ZHtU&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+            - generic [ref=f3e1003]:
+              - heading "الإحصاءات" [level=2] [ref=f3e1006]
+              - generic [ref=f3e1012]:
+                - heading "طرابزون سبور" [level=3] [ref=f3e1016]
+                - table "طرابزون سبور" [ref=f3e1017]:
+                  - caption [ref=f3e1018]: طرابزون سبور
+                  - rowgroup [ref=f3e1019]:
+                    - row [ref=f3e1020]:
+                      - columnheader "الدوري" [ref=f3e1021]:
+                        - generic [ref=f3e1023]:
+                          - generic [aria-hidden] [ref=f3e1024]: الدوري
+                          - generic [ref=f3e1025]: الدوري
+                      - columnheader "Matches played" [ref=f3e1026]:
+                        - generic [ref=f3e1028]:
+                          - generic [aria-hidden] [ref=f3e1029]: مباريات
+                          - generic [ref=f3e1030]: Matches played
+                      - columnheader "أهداف" [ref=f3e1031]:
+                        - generic [ref=f3e1033]:
+                          - generic [aria-hidden] [ref=f3e1034]: أهداف
+                          - generic [ref=f3e1035]: أهداف
+                      - columnheader "تمريرات حاسمة" [ref=f3e1036]:
+                        - generic [ref=f3e1038]:
+                          - generic [aria-hidden] [ref=f3e1039]: تمريرات حاسمة
+                          - generic [ref=f3e1040]: تمريرات حاسمة
+                      - columnheader "صفراءالبطاقات الصفراء" [ref=f3e1041]:
+                        - img "صفراءالبطاقات الصفراء" [ref=f3e1043]
+                      - columnheader "حمراءالبطاقات الحمراء" [ref=f3e1048]:
+                        - img "حمراءالبطاقات الحمراء" [ref=f3e1050]
+                    - row [aria-hidden] [ref=f3e1055]:
+                      - cell [ref=f3e1056]
+                    - row [ref=f3e1058]:
+                      - cell [ref=f3e1059]:
+                        - link "سوبر ليغ 2026-27" [ref=f3e1062] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A+%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A+%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2+2026%E2%80%9327+scores&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQlaMDegQIQBAC
+                          - generic [ref=f3e1063]:
+                            - generic [aria-hidden] [ref=f3e1064]: سوبر ليغ
+                            - generic [ref=f3e1065]: سوبر ليغ
+                          - generic [ref=f3e1066]:
+                            - generic [aria-hidden] [ref=f3e1067]: 2026-27
+                            - generic [ref=f3e1068]: 2026-27
+                      - cell "14" [ref=f3e1069]:
+                        - generic [ref=f3e1071]:
+                          - generic [aria-hidden] [ref=f3e1072]: "14"
+                          - generic [ref=f3e1073]: "14"
+                      - cell "10" [ref=f3e1074]:
+                        - generic [ref=f3e1076]:
+                          - generic [aria-hidden] [ref=f3e1077]: "10"
+                          - generic [ref=f3e1078]: "10"
+                      - cell "4" [ref=f3e1079]:
+                        - generic [ref=f3e1081]:
+                          - generic [aria-hidden] [ref=f3e1082]: "4"
+                          - generic [ref=f3e1083]: "4"
+                      - cell "2" [ref=f3e1084]:
+                        - generic [ref=f3e1086]:
+                          - generic [aria-hidden] [ref=f3e1087]: "2"
+                          - generic [ref=f3e1088]: "2"
+                      - cell "0" [ref=f3e1089]:
+                        - generic [ref=f3e1091]:
+                          - generic [aria-hidden] [ref=f3e1092]: "0"
+                          - generic [ref=f3e1093]: "0"
+                    - row [aria-hidden] [ref=f3e1094]:
+                      - cell [ref=f3e1095]
+                    - row [ref=f3e1097]:
+                      - cell [ref=f3e1098]:
+                        - link "دوري أوروبا 2026-27" [ref=f3e1101] [cursor=pointer]:
+                          - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=2026%E2%80%9327+UEFA+Europa+League+scores&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQlaMDegQIQBAD
+                          - generic [ref=f3e1102]:
+                            - generic [aria-hidden] [ref=f3e1103]: دوري أوروبا
+                            - generic [ref=f3e1104]: دوري أوروبا
+                          - generic [ref=f3e1105]:
+                            - generic [aria-hidden] [ref=f3e1106]: 2026-27
+                            - generic [ref=f3e1107]: 2026-27
+                      - cell "0" [ref=f3e1108]:
+                        - generic [ref=f3e1110]:
+                          - generic [aria-hidden] [ref=f3e1111]: "0"
+                          - generic [ref=f3e1112]: "0"
+                      - cell "0" [ref=f3e1113]:
+                        - generic [ref=f3e1115]:
+                          - generic [aria-hidden] [ref=f3e1116]: "0"
+                          - generic [ref=f3e1117]: "0"
+                      - cell "0" [ref=f3e1118]:
+                        - generic [ref=f3e1120]:
+                          - generic [aria-hidden] [ref=f3e1121]: "0"
+                          - generic [ref=f3e1122]: "0"
+                      - cell "0" [ref=f3e1123]:
+                        - generic [ref=f3e1125]:
+                          - generic [aria-hidden] [ref=f3e1126]: "0"
+                          - generic [ref=f3e1127]: "0"
+                      - cell "0" [ref=f3e1128]:
+                        - generic [ref=f3e1130]:
+                          - generic [aria-hidden] [ref=f3e1131]: "0"
+                          - generic [ref=f3e1132]: "0"
+            - generic [ref=f3e1135]:
+              - heading "نتائج البحث على الويب" [level=2] [ref=f3e1136]
+              - generic [ref=f3e1137]:
+                - generic [ref=f3e1140]:
+                  - link "Mohamed Salah - Liverpool - Forward، الملف الشخصي ... Premier League https://www.premierleague.com › players › overview" [ref=f3e1142] [cursor=pointer]:
+                    - /url: /goto?url=CAESgQEBxCJF1_JCv3XFo7WN1K5aWesJzNYMUSXhF1lHj-BbBlHN1V1XEOW6Gr6uGZobqNSrHagW5HhsnYpQ0T1sgHyR7LOXgC9k8JvyZsdDT0xgTXAThr2vhY8E8Pvi4GdJhM1cm2kCBGvdrsiCufNEir1hqddz6cin2hot-rBiyAPzte8&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                    - heading "Mohamed Salah - Liverpool - Forward، الملف الشخصي ..." [level=3] [ref=f3e1143]
+                    - generic [ref=f3e1149]:
+                      - generic [ref=f3e1150]: Premier League
+                      - generic [ref=f3e1153]:
+                        - text: https://www.premierleague.com
+                        - generic [ref=f3e1154]: › players › overview
+                  - button "معلومات حول هذه النتيجة" [ref=f3e1159] [cursor=pointer]
+                - generic [ref=f3e1166]:
+                  - text: MohamedSalah ·
+                  - emphasis [ref=f3e1167]: الجنسية. Egypt
+                  - text: علم الدولة. Egypt · القدم المفضلة. Left · تاريخ الميلاد. 15/06/1992. المشاركات. 328. الأهداف. 193. التمريرات الحاسمة. 94. السيرة ...
+                - link "صور \"Mohamed Salah\" من \"www.premierleague.com\"" [ref=f3e1169] [cursor=pointer]:
+                  - /url: /goto?url=CAESgQEBxCJF11PZ7eUBtyYknqaATC2Hv62dWdYU_V6hnfIDH65eTS2nnNTForIVSAIstSNi4XlIawH1Kqis2pl_QYkRp7BTMxWOT9KoePOhaej0-sLX-KY4KO-YVOZvqOqM3KlZTLfTe7OXDKzSgqMMxU3871sKbojFDXECKuKnl5Biido&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+            - generic [ref=f3e1186]:
+              - generic [ref=f3e1189]:
+                - link "Mohamed Salah - Player profile 26/27 Transfermarkt https://www.transfermarkt.com › spi..." [ref=f3e1191] [cursor=pointer]:
+                  - /url: /goto?url=CAESfAHEIkXXpiOyok447tU4ooOoT8oBnRyU_MbRBd8wK631mKnJEftbYzkgOIehsWNmTBY7M8b3vihidliTgiM1BxRb9qw5ECPtPyJXsneMFO3QMvzS-24NISXnAp9CFsq65aHM88-eH-ZPWpaJ7etbh7zaC8Ebp1CDl26aBTY&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                  - heading "Mohamed Salah - Player profile 26/27" [level=3] [ref=f3e1192]
+                  - generic [ref=f3e1198]:
+                    - generic [ref=f3e1199]: Transfermarkt
+                    - generic [ref=f3e1202]:
+                      - text: https://www.transfermarkt.com
+                      - generic [ref=f3e1203]: › spi...
+                - generic [ref=f3e1204]:
+                  - generic [ref=f3e1205]: ·
+                  - link "ترجم هذه الصفحة" [ref=f3e1206] [cursor=pointer]:
+                    - /url: /goto?url=CAESxgEBxCJF1xuYQ5lGiJNdg41yj4LaI_jq7lKmUh4WIBooA9aVtxPVaTq6shBU2iRiKKIV9kbQ0vlkSxGQj175IegvhJLSOobV1o3tYd5hr6Q_tLJRt7g5RKeA3SgIEIT7eq_jLBH6y4uoLigGAslzCmbM0Tm54MU-SnEmY4gDfJchquRQCdTUlPyzDwm8NB6sSVEl3ahUHJpgu7L1K-hDlfAIJlycxx6pkphdGCRsdBu9acn3Ym9OqNS8E3v2byiXGFRPPmx7HUQ&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                - button "معلومات حول هذه النتيجة" [ref=f3e1211] [cursor=pointer]
+              - generic [ref=f3e1217]:
+                - generic [ref=f3e1218]: ٣٠‏/٠٩‏/٢٠٢٦ —
+                - generic [ref=f3e1219]:
+                  - text: "Full name:"
+                  - emphasis [ref=f3e1220]: Mohamed Salah Hamed Mahrous Ghaly
+                  - text: "Date of birth/Age: 15/06/1992 (34) Place of birth: Nagrig, Basyoun Egypt"
+              - link [aria-hidden] [ref=f3e1223] [cursor=pointer]:
+                - /url: /goto?url=CAESfAHEIkXX6x3AXVBQrXJAdvAJHFKFAYxEXB3nC3ouSmbtgbNoNcpeIuWsqTtlOh3EA1c3t6OxEYFDx15XrYXNFo7-gMr-dqW4c3SIrgJSlPlwc44j-dS94UvGN6go-Pzk1PibwBgvEnrfxKeY3C9wnZ8ie1OB3B1keNhmzwc&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+            - generic [ref=f3e1229]:
+              - generic [ref=f3e1232]:
+                - link "محمد صلاح Wikipedia https://ar.wikipedia.org › wiki › محمد_صلاح" [ref=f3e1234] [cursor=pointer]:
+                  - /url: /goto?url=CAESigEBxCJF1zfYwUNsFhlA49o96BuvMyxlXqEpo-GoKXlx4jBywJUF4DNU-KeqBbn63_nLVDxUSb0vPtZLOlCai6W0f2jE5ASb-vv1-zeKZS219gpvzvwF4YTu1Hsf45jw-96fXEF37QRhpLC7S8361v0PElA480NdGcxbdx0kkT_vKRDMpMkD1qobwvw&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                  - heading "محمد صلاح" [level=3] [ref=f3e1235]
+                  - generic [ref=f3e1241]:
+                    - generic [ref=f3e1242]: Wikipedia
+                    - generic [ref=f3e1245]:
+                      - text: https://ar.wikipedia.org
+                      - generic [ref=f3e1246]: › wiki › محمد_صلاح
+                - button "معلومات حول هذه النتيجة" [ref=f3e1251] [cursor=pointer]
+              - generic [ref=f3e1258]:
+                - text: محمد صلاح حامد محروس غالي (مواليد 15 يونيو 1992) هو
+                - emphasis [ref=f3e1259]: لاعب كرة قدم مصري محترف
+                - text: ، يلعب حالياً في مركز الجناح الأيمن مع نادي طرابزون سبور الذي ينافس في الدوري التركي ...
+            - generic [ref=f3e1263]:
+              - generic [ref=f3e1266]:
+                - link "Mohamed Salah (@MoSalah) / X X · MoSalah أكثر من ١٩٫٥ مليون متابع" [ref=f3e1268] [cursor=pointer]:
+                  - /url: /goto?url=CAESWAHEIkXXg4cQWRlnxCCx6hrZeKjKy1mp6iXxrwaNJDmfvmdGvCC56ezry94-WnxMYe1HEM-_tTu2LXrTcvU_LCeqaOm26ClcltIXP4T_uX47iB5wzzl8lwA&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                  - heading "Mohamed Salah (@MoSalah) / X" [level=3] [ref=f3e1269]
+                  - generic [ref=f3e1275]:
+                    - generic [ref=f3e1276]: X · MoSalah
+                    - generic [ref=f3e1278]: أكثر من ١٩٫٥ مليون متابع
+                - button "معلومات حول هذه النتيجة" [ref=f3e1284] [cursor=pointer]
+              - generic [ref=f3e1291]:
+                - text: 19501422 followers · 141 following.
+                - emphasis [ref=f3e1292]: Liverpool, England
+                - text: . Joined Mar 2014. See the latest conversations with @MoSalah.
+            - generic [ref=f3e1296]:
+              - generic [ref=f3e1299]:
+                - link "محمد صلاح - نادي ليفربول لكرة القدم Liverpool FC https://www.liverpoolfc.com › mohamed-salah" [ref=f3e1301] [cursor=pointer]:
+                  - /url: /goto?url=CAESqgEBxCJF18VhuRJHcQiHF0pk8DZgTFV4Hu_ceamSoAbVDPOnj2Pdno2jvaArXAgd6i--Ry-nDmr3RRMEJlL4P5WiWK4M0rQG5VgGy01557es6s67I2Gk6YIH2oEZu0wWKkamuW5BLODr6JT4TPd2Zb7asHr3PJh6iCyfwJ3tmEnLN4GQ14OCxpL8rODBXqOj7OjH3WD79EhMDbocPlGt54yOotiybqVi7oUGaQ&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+                  - heading "محمد صلاح - نادي ليفربول لكرة القدم" [level=3] [ref=f3e1302]
+                  - generic [ref=f3e1308]:
+                    - generic [ref=f3e1309]: Liverpool FC
+                    - generic [ref=f3e1312]:
+                      - text: https://www.liverpoolfc.com
+                      - generic [ref=f3e1313]: › mohamed-salah
+                - button "معلومات حول هذه النتيجة" [ref=f3e1318] [cursor=pointer]
+              - generic [ref=f3e1323]:
+                - generic [ref=f3e1326]:
+                  - text: محمد صلاح، الملك المصري، هو
+                  - emphasis [ref=f3e1327]: الهداف التاريخي لنادي ليفربول في الدوري الإنجليزي الممتاز
+                  - text: ، وأحد أفضل اللاعبين الذين ارتدوا قميص الفريق على الإطلاق. وصل المهاجم إلى ...
+                - generic [ref=f3e1332]:
+                  - generic [ref=f3e1337]: تمت الترجمة من خلال Google ·
+                  - button "عرض النص الأصلي (English)" [ref=f3e1338] [cursor=pointer]
+              - link [aria-hidden] [ref=f3e1341] [cursor=pointer]:
+                - /url: /goto?url=CAESqgEBxCJF1934fEr44n_tSqOsJkcPJpErmFB2wCdezxGzwaTAaafP9TaZeNdIpIIawUSrR-EzvaxPMtqLFFTFIxL59hhAHEHoxgrJ3993EvdCUV3mSQluKeUHqisnlCFlz0fscXMTj4tzd6h24K0Hz-HWfiu-sWYI4D95zlqQDsfHK-NDSQIYQ_wBWB1QVKjgZdLxpWpgj3-99m_9mSOx2rpdcap9EgBOq62idQ&gsessionid=ZXe7sORnfsKGIWvVmeJ0J-oo80VXBIs23DfrTGbmNZ_pLsbTrIe4Tg
+          - generic [ref=f3e1345]:
+            - generic [ref=f3e1350]:
+              - heading "تم البحث أيضًا عن" [level=2] [ref=f3e1352]
+              - generic [ref=f3e1354]:
+                - generic [ref=f3e1355]:
+                  - link "Mohamed Salah in English" [ref=f3e1359] [cursor=pointer]:
+                    - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=Mohamed+Salah+in+English&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ1QJ6BAhaEAE
+                  - link "هدف محمد صلاح اليوم" [ref=f3e1373] [cursor=pointer]:
+                    - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%87%D8%AF%D9%81+%D9%85%D8%AD%D9%85%D8%AF+%D8%B5%D9%84%D8%A7%D8%AD+%D8%A7%D9%84%D9%8A%D9%88%D9%85&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ1QJ6BAhnEAE
+                  - link "Mohamed Salah x" [ref=f3e1391] [cursor=pointer]:
+                    - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=Mohamed+Salah+x&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ1QJ6BAhlEAE
+                  - link "محمد صلاح - ويكيبيديا" [ref=f3e1405] [cursor=pointer]:
+                    - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%85%D8%AD%D9%85%D8%AF+%D8%B5%D9%84%D8%A7%D8%AD+-+%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ1QJ6BAhiEAE
+                - generic [ref=f3e1416]:
+                  - link "أين ولد محمد صلاح" [ref=f3e1420] [cursor=pointer]:
+                    - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D8%A3%D9%8A%D9%86+%D9%88%D9%84%D8%AF+%D9%85%D8%AD%D9%85%D8%AF+%D8%B5%D9%84%D8%A7%D8%AD&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ1QJ6BAhhEAE
+                  - link "Mohamed Salah Arabic" [ref=f3e1434] [cursor=pointer]:
+                    - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=Mohamed+Salah+Arabic&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ1QJ6BAhfEAE
+                  - link "معلومات عن محمد صلاح" [ref=f3e1448] [cursor=pointer]:
+                    - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA+%D8%B9%D9%86+%D9%85%D8%AD%D9%85%D8%AF+%D8%B5%D9%84%D8%A7%D8%AD&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ1QJ6BAheEAE
+                  - link "Mohamed Salah فيسبوك" [ref=f3e1462] [cursor=pointer]:
+                    - /url: /search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&q=Mohamed+Salah+%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83&sa=X&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ1QJ6BAhcEAE
+            - navigation [ref=f3e1473]:
+              - heading "التنقل في الصفحة" [level=1] [ref=f3e1474]
+              - text: "1"
+              - link "الصفحة 2" [ref=f3e1477] [cursor=pointer]:
+                - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=10&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8tMDegQIUxAE
+                - text: "2"
+              - link "الصفحة 3" [ref=f3e1479] [cursor=pointer]:
+                - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=20&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8tMDegQIUxAG
+                - text: "3"
+              - link "الصفحة 4" [ref=f3e1481] [cursor=pointer]:
+                - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=30&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8tMDegQIUxAI
+                - text: "4"
+              - link "الصفحة 5" [ref=f3e1483] [cursor=pointer]:
+                - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=40&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8tMDegQIUxAK
+                - text: "5"
+              - link "الصفحة 6" [ref=f3e1485] [cursor=pointer]:
+                - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=50&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8tMDegQIUxAM
+                - text: "6"
+              - link "الصفحة 7" [ref=f3e1487] [cursor=pointer]:
+                - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=60&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8tMDegQIUxAO
+                - text: "7"
+              - link "الصفحة 8" [ref=f3e1489] [cursor=pointer]:
+                - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=70&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8tMDegQIUxAQ
+                - text: "8"
+              - link "الصفحة 9" [ref=f3e1491] [cursor=pointer]:
+                - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=80&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8tMDegQIUxAS
+                - text: "9"
+              - link "الصفحة 10" [ref=f3e1493] [cursor=pointer]:
+                - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=90&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8tMDegQIUxAU
+                - text: "10"
+              - heading [level=2] [ref=f3e1495]:
+                - link "التالية" [ref=f3e1496] [cursor=pointer]:
+                  - /url: /search?q=Mohamed+Salah&sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDhhBd3_uo21Qo5JfAh8Xcf40upxdg:1796674288438&ei=8BIXa72ZGvqC9u8PntfeSA&start=10&sa=N&sstk=AYl2yk8-a9gQW82P2Zxu7o4XKxMASzkG1MLeys3crRynjw6xEyIRoXjkVnvRx0HyOl1cdYYtpat4pndqvmUhWJH1ORTnR8qWhOHqTQ&ved=2ahUKEwi90fSljcKYAxV6gf0HHZ6rFwkQ8NMDegQIUxAW
+          - navigation
+      - complementary "نتائج تكميلية" [ref=f3e1499]:
+        - heading "نتائج تكميلية" [level=2] [ref=f3e1500]
+    - contentinfo [ref=f3e1502]:
+      - heading "روابط التذييل" [level=1] [ref=f3e1503]
+      - generic [ref=f3e1507]:
+        - generic [ref=f3e1509]:
+          - text: مصر
+          - generic [ref=f3e1511]:
+            - button "بهتيم، قسم ثان شبرا الخيمة - من عنوان IP" [ref=f3e1513] [cursor=pointer]:
+              - generic [ref=f3e1514]: بهتيم، قسم ثان شبرا الخيمة
+              - generic [ref=f3e1516]:
+                - text: "-"
+                - generic [ref=f3e1517]: من عنوان IP
+            - text: "-"
+            - button "تحديث الموقع الجغرافي" [ref=f3e1519] [cursor=pointer]
+        - generic [ref=f3e1522]:
+          - link "مساعدة" [ref=f3e1523] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=ar&fg=1
+          - button "إرسال ملاحظات" [ref=f3e1525] [cursor=pointer]
+          - link "الخصوصية" [ref=f3e1527] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=ar&fg=1
+          - link "البنود" [ref=f3e1528] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=ar&fg=1

@@ -1,0 +1,58 @@
+- generic [active] [ref=f6e1]:
+  - text:             
+  - navigation [ref=f6e2]:
+    - generic [ref=f6e3]:
+      - link "PRODUCT STORE" [ref=f6e4] [cursor=pointer]:
+        - /url: index.html
+      - list [ref=f6e7]:
+        - listitem [ref=f6e8]:
+          - link "Home (current)" [ref=f6e9] [cursor=pointer]:
+            - /url: index.html
+            - text: Home
+            - generic [ref=f6e10]: (current)
+        - listitem [ref=f6e11]:
+          - link "Contact" [ref=f6e12] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f6e13]:
+          - link "About us" [ref=f6e14] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f6e15]:
+          - link "Cart" [ref=f6e16] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f6e17]:
+          - link "Log in" [ref=f6e18] [cursor=pointer]:
+            - /url: "#"
+        - listitem
+        - listitem
+        - listitem [ref=f6e19]:
+          - link "Sign up" [ref=f6e20] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=f6e22]:
+    - generic [ref=f6e23]:
+      - heading "Products" [level=2] [ref=f6e24]
+      - table [ref=f6e26]:
+        - rowgroup [ref=f6e27]:
+          - row [ref=f6e28]:
+            - columnheader "Pic" [ref=f6e29]
+            - columnheader "Title" [ref=f6e30]
+            - columnheader "Price" [ref=f6e31]
+            - columnheader "x" [ref=f6e32]
+        - rowgroup
+    - generic [ref=f6e33]:
+      - heading "Total" [level=2] [ref=f6e34]
+      - generic:
+        - generic:
+          - heading [level=3]
+      - button "Place Order" [ref=f6e35]
+  - generic [ref=f6e37]:
+    - generic [ref=f6e40]:
+      - heading "About Us" [level=4] [ref=f6e41]
+      - paragraph [ref=f6e42]: We believe performance needs to be validated at every stage of the software development cycle and our open source compatible, massively scalable platform makes that a reality.
+    - generic [ref=f6e45]:
+      - heading "Get in Touch" [level=4] [ref=f6e46]
+      - paragraph [ref=f6e47]: "Address: 2390 El Camino Real"
+      - paragraph [ref=f6e48]: "Phone: +440 123456"
+      - paragraph [ref=f6e49]: "Email: demo@blazemeter.com"
+    - heading "PRODUCT STORE" [level=4] [ref=f6e53]
+  - contentinfo [ref=f6e55]:
+    - paragraph [ref=f6e56]: Copyright © Product Store

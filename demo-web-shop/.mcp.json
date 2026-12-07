@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "shopping-demo": {
+            "command": "npm",
+            "args": [
+                "start"
+            ],
+            "cwd": "C:/Users/LOQ/Desktop/mcp"
+        }
+    }
+}
